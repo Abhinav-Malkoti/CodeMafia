@@ -29,7 +29,6 @@ The following foundation is already implemented:
 
 - Monaco code editor
 - Python language editing
-- Yjs shared document
 - Real-time synchronization through y-websocket
 - Shared collaborative code
 - Player presence through Yjs Awareness
